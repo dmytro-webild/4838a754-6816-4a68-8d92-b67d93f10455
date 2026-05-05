@@ -46,13 +46,13 @@ export default function LandingPage() {
             title="دار مصر العقارية: شريكك الموثوق في عالم العقارات"
             description="نقدم خدمات متكاملة في بيع وشراء وتأجير الوحدات السكنية، مع التخصص في تقديمات الإسكان الاجتماعي وإنهاء كافة الإجراءات القانونية بكل سهولة."
             testimonials={[
-              { name: "أحمد محمود", handle: "@ahmed_m", testimonial: "خدمة ممتازة، ساعدوني في الحصول على وحدة في الإسكان الاجتماعي بكل سرعة واحترافية.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg", imageAlt: "luxury real estate agency modern office" },
-              { name: "سارة علي", handle: "@sarah_a", testimonial: "تجربة رائعة في شراء شقتي الأولى. شكراً دار مصر على الأمانة والشفافية.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg", imageAlt: "luxury real estate agency modern office" },
+              { name: "أحمد محمود", handle: "@ahmed_m", testimonial: "خدمة ممتازة، ساعدوني في الحصول على وحدة في الإسكان الاجتماعي بكل سرعة واحترافية.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg?_wi=1", imageAlt: "luxury real estate agency modern office" },
+              { name: "سارة علي", handle: "@sarah_a", testimonial: "تجربة رائعة في شراء شقتي الأولى. شكراً دار مصر على الأمانة والشفافية.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg?_wi=1", imageAlt: "luxury real estate agency modern office" },
               { name: "خالد إبراهيم", handle: "@khaled_i", testimonial: "أنصح الجميع بالتعامل معهم، سرعة في الإجراءات ومتابعة دائمة لكل التفاصيل القانونية.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/unrecognizable-man-formal-shirt-tie-working-office_1098-20585.jpg", imageAlt: "luxury real estate agency modern office" },
-              { name: "ياسر فهمي", handle: "@yasser_f", testimonial: "فريق عمل محترف ويدرك تماماً تعقيدات الإسكان الاجتماعي.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg", imageAlt: "luxury real estate agency modern office" },
-              { name: "نورهان هشام", handle: "@nourhan_h", testimonial: "تعامل راقي وشفافية مطلقة في كل خطوة، شكراً لكم.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg", imageAlt: "luxury real estate agency modern office" }
+              { name: "ياسر فهمي", handle: "@yasser_f", testimonial: "فريق عمل محترف ويدرك تماماً تعقيدات الإسكان الاجتماعي.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg?_wi=1", imageAlt: "luxury real estate agency modern office" },
+              { name: "نورهان هشام", handle: "@nourhan_h", testimonial: "تعامل راقي وشفافية مطلقة في كل خطوة، شكراً لكم.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg?_wi=1", imageAlt: "luxury real estate agency modern office" }
             ]}
-            imageSrc="http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg?_wi=2"
             imageAlt="مكتب دار مصر العقارية"
             mediaAnimation="blur-reveal"
             avatars={[
@@ -82,9 +82,9 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={false}
             features={[
-              { title: "بيع وشراء وتأجير", description: "توفير فرص سكنية وتجارية مميزة مع ضمان حقوق الطرفين.", icon: Home, mediaItems: [{ imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg" }, { imageSrc: "http://img.b2bpic.net/free-photo/modern-architecture-with-rhythm-balconies-urban-style_169016-69191.jpg" }] },
-              { title: "خدمات الإسكان الاجتماعي", description: "التقديم الاحترافي على وحدات الإسكان الاجتماعي وزيادة فرص قبول ملفك.", icon: Building, mediaItems: [{ imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg" }, { imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205445.jpg" }] },
-              { title: "الإجراءات القانونية", description: "تغيير محل الإقامة، استخراج شهادات الدخل المعتمدة، والتقديم على وزارة الإسكان.", icon: FileText, mediaItems: [{ imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg" }, { imageSrc: "http://img.b2bpic.net/free-photo/lawyer-filling-document_23-2147984144.jpg" }] }
+              { title: "بيع وشراء وتأجير", description: "توفير فرص سكنية وتجارية مميزة مع ضمان حقوق الطرفين.", icon: Home, mediaItems: [{ imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg?_wi=2" }, { imageSrc: "http://img.b2bpic.net/free-photo/modern-architecture-with-rhythm-balconies-urban-style_169016-69191.jpg" }] },
+              { title: "خدمات الإسكان الاجتماعي", description: "التقديم الاحترافي على وحدات الإسكان الاجتماعي وزيادة فرص قبول ملفك.", icon: Building, mediaItems: [{ imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg?_wi=2" }, { imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205445.jpg" }] },
+              { title: "الإجراءات القانونية", description: "تغيير محل الإقامة، استخراج شهادات الدخل المعتمدة، والتقديم على وزارة الإسكان.", icon: FileText, mediaItems: [{ imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg?_wi=2" }, { imageSrc: "http://img.b2bpic.net/free-photo/lawyer-filling-document_23-2147984144.jpg" }] }
             ]}
             title="خدماتنا المتميزة"
             description="نغطي كافة الجوانب العقارية لنوفر عليك عناء البحث والإجراءات الحكومية."
@@ -111,7 +111,7 @@ export default function LandingPage() {
             textboxLayout="default"
             useInvertedBackground={false}
             testimonials={[
-              { id: "1", name: "محمد علي", role: "عميل سابق", testimonial: "أمانة عالية واحترافية في التعامل، شكراً دار مصر.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg" },
+              { id: "1", name: "محمد علي", role: "عميل سابق", testimonial: "أمانة عالية واحترافية في التعامل، شكراً دار مصر.", imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg?_wi=3" },
               { id: "2", name: "منى حسن", role: "عميلة حالية", testimonial: "وفروا علي الكثير من الوقت والجهد في إجراءات الإسكان.", imageSrc: "http://img.b2bpic.net/free-photo/dealership-concept-bank-concept-toned-sales-manager-ready-give-key-young-couple-love-after-signing-agreement-contract-purchase-sale_549566-193.jpg" },
               { id: "3", name: "إبراهيم محمود", role: "عميل سابق", testimonial: "أفضل مكتب عقاري تعاملت معه من حيث المتابعة.", imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-couple-talking-real-estate-agent_23-2150322087.jpg" },
               { id: "4", name: "يوسف عادل", role: "عميل سابق", testimonial: "شكراً لمصداقيتكم في تسليم الوحدات.", imageSrc: "http://img.b2bpic.net/free-photo/happy-relaxed-mature-business-man-standing-office-cafe-leaning-counter-holding-jacket-shoulder_74855-15162.jpg" },
