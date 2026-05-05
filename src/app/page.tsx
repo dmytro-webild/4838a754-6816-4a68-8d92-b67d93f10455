@@ -65,7 +65,7 @@ export default function LandingPage() {
           handle: "@ahmed_m",
           testimonial: "خدمة ممتازة، ساعدوني في الحصول على وحدة في الإسكان الاجتماعي بكل سرعة واحترافية.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg?_wi=1",
           imageAlt: "luxury real estate agency modern office",
         },
         {
@@ -73,7 +73,7 @@ export default function LandingPage() {
           handle: "@sarah_a",
           testimonial: "تجربة رائعة في شراء شقتي الأولى. شكراً دار مصر على الأمانة والشفافية.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg?_wi=1",
           imageAlt: "luxury real estate agency modern office",
         },
         {
@@ -81,7 +81,7 @@ export default function LandingPage() {
           handle: "@khaled_i",
           testimonial: "أنصح الجميع بالتعامل معهم، سرعة في الإجراءات ومتابعة دائمة لكل التفاصيل القانونية.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/unrecognizable-man-formal-shirt-tie-working-office_1098-20585.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/unrecognizable-man-formal-shirt-tie-working-office_1098-20585.jpg?_wi=1",
           imageAlt: "luxury real estate agency modern office",
         },
         {
@@ -89,7 +89,7 @@ export default function LandingPage() {
           handle: "@yasser_f",
           testimonial: "فريق عمل محترف ويدرك تماماً تعقيدات الإسكان الاجتماعي.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg?_wi=1",
           imageAlt: "luxury real estate agency modern office",
         },
         {
@@ -97,11 +97,11 @@ export default function LandingPage() {
           handle: "@nourhan_h",
           testimonial: "تعامل راقي وشفافية مطلقة في كل خطوة، شكراً لكم.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg?_wi=1",
           imageAlt: "luxury real estate agency modern office",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg?_wi=2"
       imageAlt="مكتب دار مصر العقارية"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -175,13 +175,13 @@ export default function LandingPage() {
           icon: Home,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg?_wi=2",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/modern-architecture-with-rhythm-balconies-urban-style_169016-69191.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg?_wi=3",
           imageAlt: "apartment building exterior residential",
         },
         {
@@ -190,13 +190,13 @@ export default function LandingPage() {
           icon: Building,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg?_wi=2",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205445.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/unrecognizable-man-formal-shirt-tie-working-office_1098-20585.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/unrecognizable-man-formal-shirt-tie-working-office_1098-20585.jpg?_wi=2",
           imageAlt: "apartment building exterior residential",
         },
         {
@@ -205,13 +205,13 @@ export default function LandingPage() {
           icon: FileText,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg?_wi=2",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/lawyer-filling-document_23-2147984144.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/dealership-concept-bank-concept-toned-sales-manager-ready-give-key-young-couple-love-after-signing-agreement-contract-purchase-sale_549566-193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dealership-concept-bank-concept-toned-sales-manager-ready-give-key-young-couple-love-after-signing-agreement-contract-purchase-sale_549566-193.jpg?_wi=1",
           imageAlt: "apartment building exterior residential",
         },
       ]}
@@ -257,14 +257,14 @@ export default function LandingPage() {
           name: "محمد علي",
           role: "عميل سابق",
           testimonial: "أمانة عالية واحترافية في التعامل، شكراً دار مصر.",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg?_wi=3",
         },
         {
           id: "2",
           name: "منى حسن",
           role: "عميلة حالية",
           testimonial: "وفروا علي الكثير من الوقت والجهد في إجراءات الإسكان.",
-          imageSrc: "http://img.b2bpic.net/free-photo/dealership-concept-bank-concept-toned-sales-manager-ready-give-key-young-couple-love-after-signing-agreement-contract-purchase-sale_549566-193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dealership-concept-bank-concept-toned-sales-manager-ready-give-key-young-couple-love-after-signing-agreement-contract-purchase-sale_549566-193.jpg?_wi=2",
         },
         {
           id: "3",
