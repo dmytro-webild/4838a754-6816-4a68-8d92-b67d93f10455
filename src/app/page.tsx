@@ -46,13 +46,13 @@ export default function LandingPage() {
             title="دار مصر العقارية: شريكك الموثوق في عالم العقارات"
             description="نقدم خدمات متكاملة في بيع وشراء وتأجير الوحدات السكنية، مع التخصص في تقديمات الإسكان الاجتماعي وإنهاء كافة الإجراءات القانونية بكل سهولة."
             testimonials={[
-              { name: "أحمد محمود", handle: "@ahmed_m", testimonial: "خدمة ممتازة، ساعدوني في الحصول على وحدة في الإسكان الاجتماعي بكل سرعة واحترافية.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg?_wi=1", imageAlt: "luxury real estate agency modern office" },
+              { name: "أحمد محمود", handle: "@ahmed_m", testimonial: "خدمة ممتازة، ساعدوني في الحصول على وحدة في الإسكان الاجتماعي بكل سرعة واحترافية.", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DImxy4Q3TPyP5IqT8xanqSoyMN/uploaded-1777978667731-ozrvsj5c.jpg", imageAlt: "Logo" },
               { name: "سارة علي", handle: "@sarah_a", testimonial: "تجربة رائعة في شراء شقتي الأولى. شكراً دار مصر على الأمانة والشفافية.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/business-person-planning-alternative-energies_23-2149205428.jpg?_wi=1", imageAlt: "luxury real estate agency modern office" },
               { name: "خالد إبراهيم", handle: "@khaled_i", testimonial: "أنصح الجميع بالتعامل معهم، سرعة في الإجراءات ومتابعة دائمة لكل التفاصيل القانونية.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/unrecognizable-man-formal-shirt-tie-working-office_1098-20585.jpg", imageAlt: "luxury real estate agency modern office" },
               { name: "ياسر فهمي", handle: "@yasser_f", testimonial: "فريق عمل محترف ويدرك تماماً تعقيدات الإسكان الاجتماعي.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/young-cheerful-couple-holding-new-house-keys_1163-5216.jpg?_wi=1", imageAlt: "luxury real estate agency modern office" },
               { name: "نورهان هشام", handle: "@nourhan_h", testimonial: "تعامل راقي وشفافية مطلقة في كل خطوة، شكراً لكم.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/smiling-senior-businessman-talking-partner_1262-1998.jpg?_wi=1", imageAlt: "luxury real estate agency modern office" }
             ]}
-            imageSrc="http://img.b2bpic.net/free-photo/office-administrator-discusses-transactional-details-with-financial-broker_482257-123292.jpg?_wi=2"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DImxy4Q3TPyP5IqT8xanqSoyMN/uploaded-1777978667731-ozrvsj5c.jpg"
             imageAlt="مكتب دار مصر العقارية"
             mediaAnimation="blur-reveal"
             avatars={[
@@ -152,8 +152,9 @@ export default function LandingPage() {
           <FooterBase
             columns={[
               { title: "خدماتنا", items: [{ label: "البيع والشراء", href: "#" }, { label: "الإسكان الاجتماعي", href: "#" }, { label: "إجراءات قانونية", href: "#" }] },
-              { title: "اتصل بنا", items: [{ label: "الواتساب", href: "#" }, { label: "الفيسبوك", href: "#" }, { label: "01000000000", href: "tel:01000000000" }] }
+              { title: "اتصل بنا", items: [{ label: "الواتساب", href: "#" }, { label: "الفيصل", href: "#" }, { label: "01000000000", href: "tel:01000000000" }] }
             ]}
+            logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DImxy4Q3TPyP5IqT8xanqSoyMN/uploaded-1777978667731-ozrvsj5c.jpg"
             logoText="دار مصر العقارية"
           />
         </div>
